@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+Software Quality Assurance Engineer specializing in test automation, Playwright, Python, and ERP systems.
+Beyond work, I enjoy hiking, running, playing table tennis and learning new languages
 <!--
 **angelofiestada/angelofiestada** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
